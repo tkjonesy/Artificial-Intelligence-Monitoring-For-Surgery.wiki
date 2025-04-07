@@ -1,0 +1,1 @@
+The `OnnxRunner` Class is to act as the main wrapper Class that handles starting an inference and parsing its results.
