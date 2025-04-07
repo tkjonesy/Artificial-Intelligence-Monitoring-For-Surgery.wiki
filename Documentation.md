@@ -1,0 +1,1 @@
+Documentation page for the AIMs Application. These pages break down each major component of the application and how it works. 
