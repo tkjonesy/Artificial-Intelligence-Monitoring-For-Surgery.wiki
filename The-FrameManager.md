@@ -9,7 +9,7 @@ The Timer task runs every (1000 / fps) second(s). It is responsible for hot-swap
 
 The `processExecutor` is a `SingThreadExecutor` that handles processing each frame from the `rawFrameQueue`. \
 The first step is to grab the raw frame from the `rawFrameQueue`. If the current frame count is the threshold for `processEveryNthFrame`, then  the `inferenceExecutor` runs an inference and returns the objects detected. \
-Whether the `inferenceExecutor` ran or not, the image then goes through the drawing of the frame like bounding boxes, rotation, and the timer. \ 
+Whether the `inferenceExecutor` ran or not, the image then goes through the drawing of the frame like bounding boxes, rotation, an timer. \
 Once the `processedFrame` is completed, the frame is added to the `processedFrameQueue`. If the session is active and video recording is enabled, the `processedFrame` is added to the `recordingFrameQueue`.
 
 ## Display Thread
