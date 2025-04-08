@@ -9,7 +9,7 @@ This is done by using Jackson `ObjectMapper` Object to map a .json to an Object.
 
 ## Accessing the settings
 
-Throughout the application, the programs are grabbed from the static instance `currentSettings`. When getting a setting, you will do `ProgramSettings.getCurrentSettings().get{VARIABLE}();`. All variables are equipped with a Getter method that automatically generates during the build process. \
+Throughout the application, the programs are grabbed from the static instance `currentSettings`. When getting a setting, you will do `ProgramSettings.getCurrentSettings().get{VARIABLE}();`. All variables are equipped with a Getter method that automatically generates during the build process. 
 
 ## Adding a Setting
 
