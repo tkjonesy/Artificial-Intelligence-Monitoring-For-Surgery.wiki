@@ -1,0 +1,2 @@
+The purpose of the `LogHandler` Class is to handle all the logging input from `OnnxRunner` and outputting to the logging panel. \
+It contains the `FileSession` instance for the session to save each log to the file, the `JTextPane` from the frontend to render logs, and `InferenceLogQueue` that comes from `OnnxRunner`
