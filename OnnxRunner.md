@@ -1,4 +1,3 @@
-# OnnxRunner
 
 The `OnnxRunner` Class is to act as the main wrapper Class that handles starting an inference, processing an inference, and adding logs to the log handler.
 
