@@ -1,6 +1,6 @@
 
 The `ProgramSettings` is responsible for handling all of the customization options the end-user can edit to their liking. \
-These include the camera device, the rotation, mirroring, which model and names file to use, save location, and many more. \ 
+These include the camera device, the rotation, mirroring, which model and names file to use, save location, and many more. 
 
 ## Loading the settings
 
