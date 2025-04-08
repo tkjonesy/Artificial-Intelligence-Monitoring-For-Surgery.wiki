@@ -1,4 +1,3 @@
-# FrameManager
 
 The `FrameManager` class is responsible for distributing the Frames captured by the camera device. The frame pipeline consists of 4 threads and 3 tread-safe queues. 
 
