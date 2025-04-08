@@ -8,3 +8,4 @@ As of Spring 2025, we accomplished nearly all of our goals presented by the spon
 - The current method for grabbing camera device names and indexes are not reliable and are susceptible to mapping the a camera name with an incorrect index.
 - When you refresh the camera devices in settings on Windows, the current camera feed freezes and OpenCV yells saying it is unable to record. To remedy this you can just change the camera device in settings, click apply, then change it back.
 - The Unit Tests need another look through. The settings tests gave false positives however we did not have time to go and fix it.
+- When installing the software via the packaged release on Mac and Windows, the OS warns the user it may cause a virus. To fix these you need to sign and verify the program via the Mac method and Windows method. However because this uses external libraries that are unsigned like OnnxRuntime and OpenCV, the signing process is complicated.
